@@ -1,0 +1,1 @@
+ICO ratings from various people with their fingers on the pulse: https://cryptodiffer.com/
