@@ -1,0 +1,1 @@
+Fundamentals of various coins for traders: https://college.lbx.com/basics/0-cryptocurrency-explained/
