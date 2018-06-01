@@ -4,6 +4,8 @@ TCRS:
 intro: https://medium.com/@ilovebagels/token-curated-registries-1-0-61a232f8dac7
 updates: https://medium.com/@ilovebagels/token-curated-registries-1-1-2-0-tcrs-new-theory-and-dev-updates-34c9f079f33d
 details: https://medium.com/@eamunoz.me/a-closer-look-at-tcr-1-1-and-the-%C2%B5-equation-7eafad6e882e
+
+
 implementation:
 
 Steem
