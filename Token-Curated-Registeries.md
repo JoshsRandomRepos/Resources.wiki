@@ -8,4 +8,5 @@
 * Design patterns: https://medium.com/coinmonks/token-curated-registry-tcr-design-patterns-4de6d18efa15
 
 Curation markets update: https://medium.com/@simondlr/curation-markets-curved-bonding-update-02-april-2018-87c593d629c2
+
 Curation markets update: https://medium.com/@simondlr/curation-markets-update-28-february-2018-2701f6a760cc
