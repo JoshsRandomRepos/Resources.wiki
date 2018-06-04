@@ -9,6 +9,11 @@ An example of which is Bancor, which allows for a reserve ratio; defined by the 
 
 This is fun. From our curves we can also define a spread. Or we can use two separate curves to create this. Those curves can also be dynamic based on the reserveRatio!! Shitfuck, Set the controls for the heart of the sun!! 
 
+We can do ICO's in this way also.
+
+Note that bonding curves can be front run by miners but mitigated by implementing a gas limit. Also to note is that nesting bonded tokens will increase volatility, they would be akin to a derivative. As such implementers of bonding curves should think about the implications - one proposed solution is to limit a nesting reserve ratio.  
+[Source](https://hackernoon.com/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17).
+
 
 
 
