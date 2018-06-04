@@ -1,13 +1,22 @@
 **Curved bonding**
-By taking two inputs and by setting a ratio we define a bonding curve. If one of those inputs is a variable 
+A bonding curve is an equation that defines token price as a function of token supply. (e.g. currentPrice = tokenSupply². Equations to follow are based on this quadratic example)
+
+But how do we compute the sum of all the infinitely small changes in price? We start by calculating the current poolBalance (poolBalance = 1/3 * tokenSupply³). We can use algebra to move this equation around based on whether we are buying or selling but when we subtract the difference we get the current token value! e.g. (priceForTokens = 1/3* (tokenSupply + 10)³ — poolBalance)
+
+The examples provided are a quadratic but other types of curve can be substituted. 
+
+An example of which is Bancor, which allows for a reserve ratio; defined by the relationship between token price, token supply and poolBalance. (e.g. reserveRatio = poolBalance / (currentPrice * tokenSupply)). The previous example unpacks to the following: reserveRatio = 1/3 * tokenSupply³ / (tokenSupply² * tokenSupply) = 1/3
+
+This is fun. From our curves we can also define a spread. Or we can use two separate curves to create this. Those curves can also be dynamic based on the reserveRatio!! Shitfuck, Set the controls for the heart of the sun!! 
 
 
 
 
 
-
+***
 
 **References**
+
 https://hackernoon.com/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17
 
 https://medium.com/@simondlr/tokens-2-0-curved-token-bonding-in-curation-markets-1764a2e0bee5
@@ -15,3 +24,4 @@ https://medium.com/@simondlr/tokens-2-0-curved-token-bonding-in-curation-markets
 https://medium.com/@simondlr/curation-markets-curved-bonding-update-02-april-2018-87c593d629c2
 
 https://medium.com/@simondlr/solving-price-discovery-of-non-rivalrous-goods-with-curved-bonding-27b2186d55d5
+
