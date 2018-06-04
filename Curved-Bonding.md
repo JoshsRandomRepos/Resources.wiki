@@ -15,6 +15,26 @@ We can do ICO's in this way also.
 Note that bonding curves can be front run by miners but mitigated by implementing a gas limit. Also to note is that nesting bonded tokens will increase volatility, they would be akin to a derivative. As such implementers of bonding curves should think about the implications - one proposed solution is to limit a nesting reserve ratio.  
 [Source](https://hackernoon.com/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17).
 
+**Next article**
+
+In continuous token models, we must ask who is the beneficiary of contributed ETH?
+* No one (burning)
+* Independent Dynamic (pre-paid)
+* Voted Dynamic
+* Multi-sig
+* DAO Beneficary
+
+Burning seems irrational as no one actually benefits. Best it go to someone doing something useful!?
+Independents working rationally are perhaps more ideal (e.g. OpenZeppelin)?? Careful of feedback loops though; time locks or burning are possible soloutions. Voted dynamic is a ranked list, potentially of people fostering the token. Multi-sig can be combined with votes, they then hold decision over community. DAO is a multi-sig with range voting; however this reintroduces complexity that continuous token models seek to mitigate.
+
+We can use these continuous models for curation as an early example. 
+Another use would be if the projects making money externally then tokens could be issued as a dividend scheme.
+
+Interestingly if we have a global namespace (like fairhead.eth) we can combine it with a bonding curve. This would create a network of value around the handle, incentivising the owner to align interest with the networks supporters. This is a Meme Market. 
+
+[[Source](https://media.consensys.net/exploring-continuous-token-models-towards-a-million-networks-of-value-fff153175776)] 
+
+
 
 
 
