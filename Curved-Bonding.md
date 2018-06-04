@@ -1,4 +1,5 @@
 **Curved bonding**
+
 A bonding curve is an equation that defines token price as a function of token supply. (e.g. currentPrice = tokenSupply². Equations to follow are based on this quadratic example)
 
 But how do we compute the sum of all the infinitely small changes in price? We start by calculating the current poolBalance (poolBalance = 1/3 * tokenSupply³). We can use algebra to move this equation around based on whether we are buying or selling but when we subtract the difference we get the current token value! e.g. (priceForTokens = 1/3* (tokenSupply + 10)³ — poolBalance)
