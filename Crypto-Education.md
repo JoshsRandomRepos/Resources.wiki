@@ -3,3 +3,5 @@ Fundamentals of various coins for traders: https://college.lbx.com/basics/0-cryp
 Aviv Zohar's BlockDAG work (SPECTRE/GHOST): http://www.avivz.net/index.html
 
 The royal fork, graphical Ethereum: https://www.royalfork.org/2017/12/10/eth-graphical-address/
+
+Annotated Bitcoin white paper (not read yet): https://genius.com/Satoshi-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system-annotated
