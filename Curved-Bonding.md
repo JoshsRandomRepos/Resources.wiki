@@ -34,9 +34,9 @@ Interestingly if we have a global namespace (like globalcooling.eth) we can comb
 
 [[Source](https://media.consensys.net/exploring-continuous-token-models-towards-a-million-networks-of-value-fff153175776)] 
 
+**Next article**
 
-
-
+So let's apply all this to lists, AKA Token Curated Registries (TCR's) - same model as curation markets just lists instead. This creates a liquid low barrier entry to market for curation and categorisation OF ANYTHING. ETH in generates tokens, tokens burnt returns ETH, the amount of which is dependent on the type(s) of curves used. With a dual curve the value of the list increases or decreases with usefulness. The better curated a list the higher its value until it reaches a point of marginal usefulness - at which point churn occurs. At this point mitosis can occur or the churn can continue. [Source](https://medium.com/@simondlr/continuous-token-curated-registries-the-infinity-of-lists-69024c9eb70d)
 
 
 ***
