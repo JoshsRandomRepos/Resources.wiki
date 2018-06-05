@@ -36,7 +36,17 @@ Interestingly if we have a global namespace (like globalcooling.eth) we can comb
 
 **Next article**
 
-So let's apply all this to lists, AKA Token Curated Registries (TCR's) - same model as curation markets just lists instead. This creates a liquid low barrier entry to market for curation and categorisation OF ANYTHING. ETH in generates tokens, tokens burnt returns ETH, the amount of which is dependent on the type(s) of curves used. With a dual curve the value of the list increases or decreases with usefulness. The better curated a list the higher its value until it reaches a point of marginal usefulness - at which point churn occurs. At this point mitosis can occur or the churn can continue. [Source](https://medium.com/@simondlr/continuous-token-curated-registries-the-infinity-of-lists-69024c9eb70d)
+So let's apply all this to lists, AKA Token Curated Registries (TCR's) - the same model as curation markets just lists instead. This creates a liquid low barrier entry to market for curation and categorization OF ANYTHING. ETH in generates tokens, tokens burnt returns ETH, the amount of which is dependent on the type(s) of curves used. With a dual curve, the value of the list increases or decreases with usefulness. The better curated a list the higher its value until it reaches a point of marginal usefulness - at which point churn occurs. At this point, mitosis can occur or the churn can continue. [Source](https://medium.com/@simondlr/continuous-token-curated-registries-the-infinity-of-lists-69024c9eb70d)
+
+**Next Article**
+
+If we apply bonding to a namespace we can use the tokens to create schnelling points - attention hooks. If use is built for the tokens created then further value is created as demand for something other than a meme drives up the value - but what is good enough not to bother? What is the optimal curve of cost for a meme?  
+
+
+[Source](https://media.consensys.net/hashtag-markets-mashing-together-reddit-schelling-points-tokenisation-autonomous-organisations-ceec3cd3baf0)
+
+
+
 
 
 ***
