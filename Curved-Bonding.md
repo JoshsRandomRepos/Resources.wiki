@@ -30,7 +30,7 @@ Independents working rationally are perhaps more ideal (e.g. OpenZeppelin)?? Car
 We can use these continuous models for curation as an early example. 
 Another use would be if the projects making money externally then tokens could be issued as a dividend scheme.
 
-Interestingly if we have a global namespace (like fairhead.eth) we can combine it with a bonding curve. This would create a network of value around the handle, incentivising the owner to align interest with the networks supporters. This is a Meme Market. 
+Interestingly if we have a global namespace (like globalcooling.eth) we can combine it with a bonding curve to crate a network of value. Those creating platforms that accept globalcooling tokens are incentivised to align interest with those of network supporters. This is a Meme Market. Combine it with a TCR and you incentivise the list to curate itself. 
 
 [[Source](https://media.consensys.net/exploring-continuous-token-models-towards-a-million-networks-of-value-fff153175776)] 
 
