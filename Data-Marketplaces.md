@@ -23,11 +23,11 @@ Ocean plans top decentralise the above as illustrated:
 verified then it’s satisfied Ocean’s needs. PolkaDot for state, Truebit for proofs and IPLD [IPLD2018] for content-addressed data can help.
 
 **The Core Protocol**
-Proof of data/services
-Curation Markets - List of data/services curation market data. Outcome is predicted, proving it creates Curated Proof Markets
-Pricing/Metadata - Fixed price, auction, free, as well as IP rights (ColaIP)
-Identity - Staked TCR 
-Chain maintenance - Store tokens, validate tx, store metadata/links etc.
+* Proof of data/services
+* Curation Markets - List of data/services curation market data. Outcome is predicted, proving it creates Curated Proof Markets
+* Pricing/Metadata - Fixed price, auction, free, as well as IP rights (ColaIP)
+* Identity - Staked TCR 
+* Chain maintenance - Store tokens, validate tx, store metadata/links etc.
 
 **Market place**
 * Top: Client ​is the data/service consumer
