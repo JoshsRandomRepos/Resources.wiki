@@ -36,8 +36,15 @@ Chain maintenance - Store tokens, validate tx, store metadata/links etc.
 ![](https://github.com/JoshsRandomRepos/Resources/blob/master/Images/OceanProtocol%20diagram.png?raw=true)
 
 **Interaction**
+Contract setup
 * Client discovers service they want to use
 * Client/Service setup agreements related to settlement, and execute/abort conditions
 * Client agrees and stakes tokens in an escrow
 * (Optional) A set of validators are chosen who verify the service proofs
 * Contracts are signed and deployed on chain
+Access Control and network consumption
+* Client connects to service and authenticates
+* Service auths client based on the on chain contract
+* Upon auth client is granted access and consumes the service 
+Verification and settlement
+Continue from p15
