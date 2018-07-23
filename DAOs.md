@@ -6,3 +6,6 @@ Persona attention bonds: https://medium.com/@simondlr/monetizing-your-attention-
 
 Maximizing Novelty: The Potential Use of Blockchains in the Design of Sustainable Online Communities:
 https://docs.google.com/document/d/1o61nG-iWGd2TzMd6SudWrm8YN27ktjdcYnmZSA4PS8E/edit
+
+Recommended reading from Pillar Unconference2018:
+![](https://photos.app.goo.gl/szsoahoQy5KKWJTk7)
