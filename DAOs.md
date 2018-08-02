@@ -24,3 +24,9 @@ Notes from Pillar Unconference2018 DAO discussion:
 * Two cheers for the anarchists
 * Corporate metabolisim - Pacp Xander Nathan
 * Icelandic Goverment as a case post 2008 crisis. 
+
+Dark DAO's: 
+http://hackingdistributed.com/2018/07/02/on-chain-vote-buying/
+
+Follow up article:
+https://pdaian.com/blog/vote-buying-on-chain-governance-and-quadratic-plutocracy/
