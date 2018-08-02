@@ -64,3 +64,5 @@ https://medium.com/@simondlr/solving-price-discovery-of-non-rivalrous-goods-with
 https://media.consensys.net/hashtag-markets-mashing-together-reddit-schelling-points-tokenisation-autonomous-organisations-ceec3cd3baf0
 
 Maximizing Novelty: The Potential Use of Blockchains in the Design of Sustainable Online Communities: https://docs.google.com/document/d/1o61nG-iWGd2TzMd6SudWrm8YN27ktjdcYnmZSA4PS8E/edit
+
+Math on curved bonding: http://coders-errand.com/token_bonding_curves/
