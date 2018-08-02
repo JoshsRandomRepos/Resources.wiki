@@ -9,3 +9,5 @@ Immersive math programme (from Partha) - http://immersivemath.com/ila/index.html
 Haas bot trade server to play with bot coding - http://demo04.haasonline.com:8098/#/Home
 
 The Ocean - bot coding: https://medium.com/the-ocean-trade/algorithmic-trading-101-lesson-4-portfolio-management-and-machine-learning-in-python-bc50cd53abbd
+
+Consensys Dev Tools list: https://github.com/ConsenSysLabs/ethereum-developer-tools-list
