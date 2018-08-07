@@ -68,3 +68,5 @@ Maximizing Novelty: The Potential Use of Blockchains in the Design of Sustainabl
 Math on curved bonding: http://coders-errand.com/token_bonding_curves/
 
 Greedy self interested ML modeling of boning curves: https://medium.com/incentivai/bonding-curve-simulation-using-incentivai-2b2bfe0c6400
+
+Math of single curved bonding (equation design!!): https://medium.com/@wilsonplau/on-single-bonding-curves-for-continuous-token-models-a167f5ffef89
