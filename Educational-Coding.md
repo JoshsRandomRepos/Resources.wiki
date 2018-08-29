@@ -11,3 +11,5 @@ Haas bot trade server to play with bot coding - http://demo04.haasonline.com:809
 The Ocean - bot coding: https://medium.com/the-ocean-trade/algorithmic-trading-101-lesson-4-portfolio-management-and-machine-learning-in-python-bc50cd53abbd
 
 Consensys Dev Tools list: https://github.com/ConsenSysLabs/ethereum-developer-tools-list
+
+Visualise Node packages/dependencies visually: https://npm.anvaka.com/#/view/2d/
