@@ -7,7 +7,7 @@ Currency is multiplied in practical value depending on:
 * Who you do it with
 Work laterally with dreams and "work"
 
-Is the "job" approach is for you? If yes the process of gaining employment is very gameable; you need to look good in writing and act a part well at interview. This part I can tell you what to do. 
+Is the "job" approach is for you? If yes the process of gaining employment is very gameable; you need to look good in writing and act a part well at interview. 
 
 ## Jobs:
 Create a list of companies you would like to work for (or not if its just to get by). 
