@@ -1,4 +1,4 @@
-Something unfavourable has hit, whatever you do[don't go under](https://www.youtube.com/watch?v=gsGHkUeTc_w), just take stock and [FREE YOUR DREAMS](https://www.youtube.com/watch?v=n7qMu_9v4P4) instead!
+Something happened, just take stock and [free your dreams](https://www.youtube.com/watch?v=n7qMu_9v4P4)!
 
 Currency is multiplied in practical value depending on:
 * What you do
@@ -17,5 +17,5 @@ CVs are dull, don't follow a format too carefully. Conform to norms but stand ou
 Interviews are a case of come prepared to show rather than tell; ask good questions and reveal the level of your shared understanding about their organisation.  
 
 ## Not jobs
-So much more interesting! Get a copy of the four hour work week and actually act on the framework from the very beginning. If you want to free your dreams you need to know what they are before acting on whim, and theres a lot to that. Knowing who "you" are, let alone what "your dreams" are is a soul search that lasts a life time - the best I can give on that front is that its contextual, [expand your context](https://thepolymathproject.com/private-notebooks/) :)
+So much more interesting! Knowing who "you" are, let alone what "your dreams" are though is a soul search that can last life times. Dont be discouraged, just [expand your context](https://thepolymathproject.com/private-notebooks/) :)
 
