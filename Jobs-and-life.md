@@ -18,7 +18,7 @@ Install Streak CRM and track your open rate and relationships as if you were dev
 
 If you need to save time, generalise the cover letter your sending to a large degree but add a targeted hook/sign off at the business your looking at. Boomerang for gmail has a responsive feature that will help you write a mail optimised for response, its probably short. 
 
-CVs are dull, don't follow a format too carefully. Conform to norms but stand out. Think about what you want to say and rather than being explicit and then signal it on that page. Find a form of communication that says what you need to articulate and make it mnemonic so your remembered!
+CVs are dull, don't follow a format too carefully. Conform to norms but stand out. Think about what you want to say and rather than being explicit and then signal it on that page. Find a form of communication that says what you need to articulate and make it mnemonic so you are remembered!
 
 Interviews are a case of come prepared and then show rather than tell; ask good questions and share the level of your understanding about their organisation. Doing so, will make you mnemonic!
 
