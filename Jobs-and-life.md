@@ -1,4 +1,4 @@
-Something happened, pause, take stock and [free your dreams](https://www.youtube.com/watch?v=n7qMu_9v4P4)!
+Something happened, pause, lets take stock and [free your dreams](https://www.youtube.com/watch?v=n7qMu_9v4P4)!
 
 Currency is multiplied in practical value depending on:
 * What you do
