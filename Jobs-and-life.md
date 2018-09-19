@@ -16,6 +16,6 @@ CVs are dull, don't follow a format too carefully. Conform to norms but stand ou
 
 Interviews are a case of come prepared to show rather than tell; ask good questions and reveal the level of your shared understanding about their organisation.  
 
-## Not jobs
+## Life
 So much more interesting! Knowing who "you" are, let alone what "your dreams" are though is a soul search that can last life times. Dont be discouraged, just [expand your context](https://thepolymathproject.com/private-notebooks/) :)
 
