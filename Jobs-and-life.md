@@ -27,6 +27,12 @@ CVs are dull, don't follow any particular format too carefully. Conform to norms
 
 Interviews are a case of come prepared and then show rather than tell; ask good questions and share the level of your understanding about their organisation. Doing so, will make you mnemonic!
 
+## Places to look in crypto (compilation of suggestions in OG network)
+https://crypto.jobs/
+https://cryptocurrencyjobs.co
+https://ethlance.com/
+https://remoteok.io/
+
 ## Life
 So much more interesting! Knowing who "you" are, let alone what "your dreams" are is a soul search that can last life times. Dont be discouraged, just [expand your context](https://thepolymathproject.com/private-notebooks/) and get on with testing it all empirically :)
 
