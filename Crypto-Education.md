@@ -8,7 +8,4 @@ Annotated Bitcoin white paper (not read yet): https://genius.com/Satoshi-nakamot
 
 Cryptography course from Charlie: https://www.youtube.com/channel/UC1usFRN4LCMcfIV7UjHNuQg
 
-Suggested Tutorial resource from Chrissy Nyssen, specifically recommended this one for transferrable coding skills into other languages: https://www.futurelearn.com/courses/object-oriented-principles
-
-Another suggestion by her: https://www.tutorialspoint.com
 
