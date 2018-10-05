@@ -13,3 +13,7 @@ The Ocean - bot coding: https://medium.com/the-ocean-trade/algorithmic-trading-1
 Consensys Dev Tools list: https://github.com/ConsenSysLabs/ethereum-developer-tools-list
 
 Visualise Node packages/dependencies visually: https://npm.anvaka.com/#/view/2d/
+
+Suggested Tutorial resource from Chrissy Nyssen, specifically recommended this one for transferrable coding skills into other languages: https://www.futurelearn.com/courses/object-oriented-principles
+
+Another suggestion by her: https://www.tutorialspoint.com
