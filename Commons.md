@@ -1,1 +1,1 @@
-Set up a coop: http://www.oneclickorgs.com/
+Set up a coop or association with constitution and voting governance: http://www.oneclickorgs.com/
