@@ -1,1 +1,0 @@
-Atomic swap chart, payment rails chart: https://swapready.net/
