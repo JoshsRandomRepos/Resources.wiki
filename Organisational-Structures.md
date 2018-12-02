@@ -1,1 +1,0 @@
-Sociocracy 3.0 Patterns: https://patterns.sociocracy30.org/
